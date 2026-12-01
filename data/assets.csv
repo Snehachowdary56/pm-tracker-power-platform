@@ -1,0 +1,121 @@
+AssetID,Station,Unit,AssetName,AssetType,Criticality
+A001,Tufts Cove,Unit 1,Boiler feed pump 1,Mechanical,Medium
+A002,Point Tupper,Unit 1,Cooling water pump 1,Mechanical,Low
+A003,Trenton,Unit 1,Generator transformer 1,Electrical,Medium
+A004,Lingan,Unit 1,Circuit breaker 1,Electrical,High
+A005,Tufts Cove,Unit 2,Turbine lube oil system 1,Mechanical,Medium
+A006,Point Tupper,Unit 2,Fire protection system 1,Safety,Low
+A007,Trenton,Unit 2,Air compressor 1,Mechanical,High
+A008,Lingan,Unit 2,Control system (DCS) 1,Instrumentation,Low
+A009,Tufts Cove,Unit 3,Boiler feed pump 2,Mechanical,Medium
+A010,Point Tupper,Unit 3,Cooling water pump 2,Mechanical,Medium
+A011,Trenton,Unit 3,Generator transformer 2,Electrical,Medium
+A012,Lingan,Unit 3,Circuit breaker 2,Electrical,High
+A013,Tufts Cove,Unit 1,Turbine lube oil system 2,Mechanical,High
+A014,Point Tupper,Unit 1,Fire protection system 2,Safety,Medium
+A015,Trenton,Unit 1,Air compressor 2,Mechanical,Medium
+A016,Lingan,Unit 1,Control system (DCS) 2,Instrumentation,Medium
+A017,Tufts Cove,Unit 2,Boiler feed pump 3,Mechanical,Low
+A018,Point Tupper,Unit 2,Cooling water pump 3,Mechanical,Medium
+A019,Trenton,Unit 2,Generator transformer 3,Electrical,Medium
+A020,Lingan,Unit 2,Circuit breaker 3,Electrical,Low
+A021,Tufts Cove,Unit 3,Turbine lube oil system 3,Mechanical,High
+A022,Point Tupper,Unit 3,Fire protection system 3,Safety,High
+A023,Trenton,Unit 3,Air compressor 3,Mechanical,Medium
+A024,Lingan,Unit 3,Control system (DCS) 3,Instrumentation,High
+A025,Tufts Cove,Unit 1,Boiler feed pump 4,Mechanical,High
+A026,Point Tupper,Unit 1,Cooling water pump 4,Mechanical,Medium
+A027,Trenton,Unit 1,Generator transformer 4,Electrical,Medium
+A028,Lingan,Unit 1,Circuit breaker 4,Electrical,Low
+A029,Tufts Cove,Unit 2,Turbine lube oil system 4,Mechanical,Medium
+A030,Point Tupper,Unit 2,Fire protection system 4,Safety,Medium
+A031,Trenton,Unit 2,Air compressor 4,Mechanical,Medium
+A032,Lingan,Unit 2,Control system (DCS) 4,Instrumentation,High
+A033,Tufts Cove,Unit 3,Boiler feed pump 5,Mechanical,High
+A034,Point Tupper,Unit 3,Cooling water pump 5,Mechanical,High
+A035,Trenton,Unit 3,Generator transformer 5,Electrical,Medium
+A036,Lingan,Unit 3,Circuit breaker 5,Electrical,High
+A037,Tufts Cove,Unit 1,Turbine lube oil system 5,Mechanical,Medium
+A038,Point Tupper,Unit 1,Fire protection system 5,Safety,High
+A039,Trenton,Unit 1,Air compressor 5,Mechanical,Low
+A040,Lingan,Unit 1,Control system (DCS) 5,Instrumentation,High
+A041,Tufts Cove,Unit 2,Boiler feed pump 6,Mechanical,High
+A042,Point Tupper,Unit 2,Cooling water pump 6,Mechanical,Low
+A043,Trenton,Unit 2,Generator transformer 6,Electrical,Medium
+A044,Lingan,Unit 2,Circuit breaker 6,Electrical,Low
+A045,Tufts Cove,Unit 3,Turbine lube oil system 6,Mechanical,Medium
+A046,Point Tupper,Unit 3,Fire protection system 6,Safety,Medium
+A047,Trenton,Unit 3,Air compressor 6,Mechanical,High
+A048,Lingan,Unit 3,Control system (DCS) 6,Instrumentation,Medium
+A049,Tufts Cove,Unit 1,Boiler feed pump 7,Mechanical,Medium
+A050,Point Tupper,Unit 1,Cooling water pump 7,Mechanical,Low
+A051,Trenton,Unit 1,Generator transformer 7,Electrical,Medium
+A052,Lingan,Unit 1,Circuit breaker 7,Electrical,Medium
+A053,Tufts Cove,Unit 2,Turbine lube oil system 7,Mechanical,High
+A054,Point Tupper,Unit 2,Fire protection system 7,Safety,Medium
+A055,Trenton,Unit 2,Air compressor 7,Mechanical,Medium
+A056,Lingan,Unit 2,Control system (DCS) 7,Instrumentation,High
+A057,Tufts Cove,Unit 3,Boiler feed pump 8,Mechanical,Low
+A058,Point Tupper,Unit 3,Cooling water pump 8,Mechanical,Medium
+A059,Trenton,Unit 3,Generator transformer 8,Electrical,Low
+A060,Lingan,Unit 3,Circuit breaker 8,Electrical,Medium
+A061,Tufts Cove,Unit 1,Turbine lube oil system 8,Mechanical,Medium
+A062,Point Tupper,Unit 1,Fire protection system 8,Safety,Medium
+A063,Trenton,Unit 1,Air compressor 8,Mechanical,Medium
+A064,Lingan,Unit 1,Control system (DCS) 8,Instrumentation,High
+A065,Tufts Cove,Unit 2,Boiler feed pump 9,Mechanical,Medium
+A066,Point Tupper,Unit 2,Cooling water pump 9,Mechanical,High
+A067,Trenton,Unit 2,Generator transformer 9,Electrical,Medium
+A068,Lingan,Unit 2,Circuit breaker 9,Electrical,High
+A069,Tufts Cove,Unit 3,Turbine lube oil system 9,Mechanical,Low
+A070,Point Tupper,Unit 3,Fire protection system 9,Safety,High
+A071,Trenton,Unit 3,Air compressor 9,Mechanical,Medium
+A072,Lingan,Unit 3,Control system (DCS) 9,Instrumentation,Medium
+A073,Tufts Cove,Unit 1,Boiler feed pump 10,Mechanical,Low
+A074,Point Tupper,Unit 1,Cooling water pump 10,Mechanical,Medium
+A075,Trenton,Unit 1,Generator transformer 10,Electrical,High
+A076,Lingan,Unit 1,Circuit breaker 10,Electrical,Low
+A077,Tufts Cove,Unit 2,Turbine lube oil system 10,Mechanical,Low
+A078,Point Tupper,Unit 2,Fire protection system 10,Safety,Low
+A079,Trenton,Unit 2,Air compressor 10,Mechanical,Medium
+A080,Lingan,Unit 2,Control system (DCS) 10,Instrumentation,High
+A081,Tufts Cove,Unit 3,Boiler feed pump 11,Mechanical,High
+A082,Point Tupper,Unit 3,Cooling water pump 11,Mechanical,Low
+A083,Trenton,Unit 3,Generator transformer 11,Electrical,Medium
+A084,Lingan,Unit 3,Circuit breaker 11,Electrical,High
+A085,Tufts Cove,Unit 1,Turbine lube oil system 11,Mechanical,Low
+A086,Point Tupper,Unit 1,Fire protection system 11,Safety,Medium
+A087,Trenton,Unit 1,Air compressor 11,Mechanical,Medium
+A088,Lingan,Unit 1,Control system (DCS) 11,Instrumentation,Medium
+A089,Tufts Cove,Unit 2,Boiler feed pump 12,Mechanical,Medium
+A090,Point Tupper,Unit 2,Cooling water pump 12,Mechanical,High
+A091,Trenton,Unit 2,Generator transformer 12,Electrical,High
+A092,Lingan,Unit 2,Circuit breaker 12,Electrical,Low
+A093,Tufts Cove,Unit 3,Turbine lube oil system 12,Mechanical,Medium
+A094,Point Tupper,Unit 3,Fire protection system 12,Safety,Medium
+A095,Trenton,Unit 3,Air compressor 12,Mechanical,Medium
+A096,Lingan,Unit 3,Control system (DCS) 12,Instrumentation,Medium
+A097,Tufts Cove,Unit 1,Boiler feed pump 13,Mechanical,High
+A098,Point Tupper,Unit 1,Cooling water pump 13,Mechanical,Medium
+A099,Trenton,Unit 1,Generator transformer 13,Electrical,High
+A100,Lingan,Unit 1,Circuit breaker 13,Electrical,High
+A101,Tufts Cove,Unit 2,Turbine lube oil system 13,Mechanical,Low
+A102,Point Tupper,Unit 2,Fire protection system 13,Safety,Medium
+A103,Trenton,Unit 2,Air compressor 13,Mechanical,Medium
+A104,Lingan,Unit 2,Control system (DCS) 13,Instrumentation,Medium
+A105,Tufts Cove,Unit 3,Boiler feed pump 14,Mechanical,Low
+A106,Point Tupper,Unit 3,Cooling water pump 14,Mechanical,Medium
+A107,Trenton,Unit 3,Generator transformer 14,Electrical,Medium
+A108,Lingan,Unit 3,Circuit breaker 14,Electrical,Medium
+A109,Tufts Cove,Unit 1,Turbine lube oil system 14,Mechanical,Medium
+A110,Point Tupper,Unit 1,Fire protection system 14,Safety,Medium
+A111,Trenton,Unit 1,Air compressor 14,Mechanical,Medium
+A112,Lingan,Unit 1,Control system (DCS) 14,Instrumentation,Low
+A113,Tufts Cove,Unit 2,Boiler feed pump 15,Mechanical,High
+A114,Point Tupper,Unit 2,Cooling water pump 15,Mechanical,Low
+A115,Trenton,Unit 2,Generator transformer 15,Electrical,High
+A116,Lingan,Unit 2,Circuit breaker 15,Electrical,Medium
+A117,Tufts Cove,Unit 3,Turbine lube oil system 15,Mechanical,Low
+A118,Point Tupper,Unit 3,Fire protection system 15,Safety,High
+A119,Trenton,Unit 3,Air compressor 15,Mechanical,Medium
+A120,Lingan,Unit 3,Control system (DCS) 15,Instrumentation,Low

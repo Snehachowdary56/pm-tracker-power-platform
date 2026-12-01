@@ -1,0 +1,41 @@
+OutageID,AssetID,Station,Type,Start,DurationHours
+O001,A049,Tufts Cove,Planned,2026-08-01,34.8
+O002,A096,Lingan,Forced,2026-10-05,30.0
+O003,A042,Point Tupper,Planned,2026-09-17,15.0
+O004,A104,Lingan,Planned,2026-06-29,2.9
+O005,A014,Point Tupper,Planned,2026-08-15,24.6
+O006,A072,Lingan,Planned,2026-10-21,7.5
+O007,A119,Trenton,Planned,2026-06-22,46.9
+O008,A113,Tufts Cove,Forced,2026-11-03,9.7
+O009,A102,Point Tupper,Planned,2026-07-27,76.9
+O010,A105,Tufts Cove,Planned,2026-07-06,14.0
+O011,A046,Point Tupper,Planned,2026-09-01,55.0
+O012,A095,Trenton,Forced,2026-07-03,10.6
+O013,A032,Lingan,Planned,2026-09-10,52.9
+O014,A054,Point Tupper,Forced,2026-11-24,0.9
+O015,A008,Lingan,Forced,2026-11-17,7.0
+O016,A103,Trenton,Forced,2026-08-09,9.6
+O017,A095,Trenton,Planned,2026-06-29,37.7
+O018,A056,Lingan,Forced,2026-08-27,7.7
+O019,A075,Trenton,Forced,2026-07-22,9.0
+O020,A091,Trenton,Forced,2026-09-23,6.2
+O021,A055,Trenton,Planned,2026-11-01,55.1
+O022,A091,Trenton,Planned,2026-10-19,28.3
+O023,A027,Trenton,Planned,2026-09-16,47.7
+O024,A079,Trenton,Planned,2026-09-13,27.0
+O025,A053,Tufts Cove,Planned,2026-09-29,28.0
+O026,A022,Point Tupper,Planned,2026-07-06,11.8
+O027,A009,Tufts Cove,Planned,2026-08-11,51.8
+O028,A104,Lingan,Planned,2026-08-22,198.8
+O029,A114,Point Tupper,Forced,2026-07-28,13.2
+O030,A042,Point Tupper,Planned,2026-08-14,37.1
+O031,A002,Point Tupper,Planned,2026-10-01,26.5
+O032,A060,Lingan,Forced,2026-10-23,5.4
+O033,A029,Tufts Cove,Planned,2026-07-24,36.6
+O034,A114,Point Tupper,Planned,2026-06-21,15.7
+O035,A004,Lingan,Planned,2026-07-22,6.2
+O036,A011,Trenton,Planned,2026-06-22,19.6
+O037,A067,Trenton,Planned,2026-06-01,62.9
+O038,A045,Tufts Cove,Planned,2026-09-15,12.2
+O039,A091,Trenton,Forced,2026-06-28,12.8
+O040,A102,Point Tupper,Planned,2026-09-24,33.8
